@@ -1,0 +1,26 @@
+{
+  "model_info": {
+    "model_type": "XGBClassifier",
+    "description": "XGBoost for stroke prediction",
+    "created_date": "2026-02-06"
+  },
+  "features": {
+    "feature_names": [
+      "gender",
+      "age",
+      "hypertension",
+      "heart_disease",
+      "ever_married",
+      "work_type",
+      "Residence_type",
+      "avg_glucose_level",
+      "bmi",
+      "smoking_status"
+    ]
+  },
+  "classes": [0, 1],
+  "class_labels": {
+    "0": "No Stroke",
+    "1": "Stroke"
+  }
+}

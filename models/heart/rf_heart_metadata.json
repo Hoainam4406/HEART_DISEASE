@@ -1,0 +1,34 @@
+{
+  "model_info": {
+    "model_type": "RandomForestClassifier",
+    "description": "Fine-tuned Random Forest for heart disease prediction",
+    "created_date": "2026-02-06"
+  },
+  "features": {
+    "feature_names": [
+      "age",
+      "sex",
+      "cp",
+      "trestbps",
+      "chol",
+      "fbs",
+      "restecg",
+      "thalach",
+      "exang",
+      "oldpeak",
+      "slope",
+      "ca",
+      "thal"
+    ]
+  },
+  "training": {
+    "n_features": 13,
+    "train_samples": 242,
+    "test_samples": 61
+  },
+  "classes": [0, 1],
+  "class_labels": {
+    "0": "No Heart Disease",
+    "1": "Heart Disease"
+  }
+}
